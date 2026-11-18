@@ -29,7 +29,7 @@ go install github.com/baldazi/goremod@latest
 Use the following command to replace the module name and import paths in your project:
 
 ```bash
-go remod "new/module/name"
+goremod "new/module/name"
 ```
 
 This command updates:
@@ -42,7 +42,7 @@ This command updates:
 If your current module is `old/module`, and you want to rename it to `new/module`, run:
 
 ```bash
-go remod "new/module"
+goremod "new/module"
 ```
 
 ---
